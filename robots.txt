@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+# Sitemap line is added by scripts/set-domain.py once the final domain is known.
